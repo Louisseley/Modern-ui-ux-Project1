@@ -1,4 +1,4 @@
-import { Features } from "tailwindcss";
+import Features from "./components/Features";
 import Hero from "./components/Hero";
 import Navbar from "./components/Navbar";
 import Pricing from "./components/Pricing";
@@ -7,16 +7,14 @@ import Footer from "./components/Footer";
 
 function App() {
   return (
-    <>
-      <div className="min-h-screen bg-slate-950 text-white overflow-hidden">
-        <Navbar />
-        <Hero />
-        <Features />
-        <Pricing />
-        <Testimonials />
-        <Footer />
-      </div>
-    </>
+    <div className="min-h-screen bg-slate-950 text-white overflow-hidden">
+      <Navbar />
+      <Hero />
+      <Features />
+      <Pricing />
+      <Testimonials />
+      <Footer />
+    </div>
   );
 }
 

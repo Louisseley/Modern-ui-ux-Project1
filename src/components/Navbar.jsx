@@ -4,6 +4,10 @@ import { useState } from "react";
 export default function Navbar({ scrolled }) {
   const [mobileMenuIsOpen, setMobileMenuIsOpen] = useState(false);
 
+  const ToggleNavbar = () => {
+    setMobileMenuIsOpen(false);
+  };
+
   return (
     <nav
       className={`fixed top-0 w-full z-50 transition-all duration-300 ${
@@ -68,21 +72,21 @@ export default function Navbar({ scrolled }) {
           <div className="px-4 py-4 sm:py-6 space-y-3 sm:space-y-4">
             <a
               href="#features"
-              onClick={() => setMobileMenuIsOpen(false)}
+              onClick={ToggleNavbar}
               className="block text-gray-300 hover:text-white text-sm lg:text-base"
             >
               Features
             </a>
             <a
               href="#pricing"
-              onClick={() => setMobileMenuIsOpen(false)}
+              onClick={ToggleNavbar}
               className="block text-gray-300 hover:text-white text-sm lg:text-base"
             >
               Pricing
             </a>
             <a
               href="#testimonials"
-              onClick={() => setMobileMenuIsOpen(false)}
+              onClick={ToggleNavbar}
               className="block text-gray-300 hover:text-white text-sm lg:text-base"
             >
               Testimonials
